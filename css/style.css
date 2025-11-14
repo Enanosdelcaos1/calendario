@@ -1,0 +1,69 @@
+body{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 4(1fr);
+    justify-items: center;
+    
+}
+header{
+    grid-column: 1 / span 3;
+    text-align: center;
+}
+
+div{
+    text-align: center;
+    width: 300px;
+}
+
+ol{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    padding: 0;
+}
+li{
+    text-align: right;
+}
+
+.enero-dia{
+    grid-column-start: 4;
+}
+.febrero-dia{
+    grid-column-start: 7;
+}
+.marzo-dia{
+    grid-column-start: 7;
+}
+.abril-dia{
+    grid-column-start: 3;
+}
+.mayo-dia{
+    grid-column-start: 6;
+}
+.junio-dia{
+    grid-column-start: 2;
+}
+.julio-dia{
+    grid-column-start: 5;
+}
+.agosto-dia{
+    grid-column-start: 1;
+}
+.septiembre-dia{
+    grid-column-start: 4;
+}
+.octubre-dia{
+    grid-column-start: 6;
+}
+.noviembre-dia{
+    grid-column-start: 2;
+}
+.diciembre-dia{
+    grid-column-start: 5;
+}
+
+.day-name{
+    background-color: aqua;
+    font-weight: bold;
+    text-align: center;
+}
